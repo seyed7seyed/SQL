@@ -1,0 +1,34 @@
+here's your SQL consultant toolkit—organized by what actually matters for data work:
+
+CORE EXTRACTION (master first)
+	- SELECT with aliases, DISTINCT, LIMIT
+	- WHERE with AND/OR/IN/NOT/LIKE/BETWEEN
+	- JOIN types: INNER, LEFT, RIGHT (skip FULL OUTER)
+	- Basic aggregations: COUNT, SUM, AVG, MIN, MAX
+	- GROUP BY + HAVING
+	- ORDER BY (ASC/DESC)
+
+DATA SHAPING (your bread & butter)
+	- CASE WHEN statements (your if/else logic)
+	- String functions: CONCAT, SUBSTRING, TRIM, UPPER/LOWER
+	- Date functions: DATE_TRUNC, EXTRACT, date arithmetic
+	- Type casting: CAST, :: notation
+	- NULL handling: COALESCE, NULLIF
+
+ADVANCED ANALYTICS (premium skills)
+	- CTEs (WITH clauses)—these are your temp DataFrames
+	- Window functions: ROW_NUMBER, RANK, LAG/LEAD, running sums
+	- UNION vs UNION ALL
+	- Subqueries in SELECT and WHERE
+
+JUST ENOUGH PERFORMANCE
+	- EXPLAIN basics (to check if query will be slow)
+	- Understanding indexes conceptually
+	- Knowing when to use LIMIT during development
+
+skip: stored procedures, triggers, user permissions, database design, normalization theory. that's not consultant territory.
+
+focus on PostgreSQL syntax—it's the most transferable and what modern platforms use.
+
+
+** Use DBeavor to Learn & Practice  **
